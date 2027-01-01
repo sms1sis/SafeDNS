@@ -98,7 +98,7 @@ jobs:
         path: SafeDNS-DoH-armv8a-v${{ steps.version.outputs.version }}-${{ steps.date.outputs.date }}.apk
 
     - name: Create Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         tag_name:              v${{ steps.version.outputs.version }}
         name:                  Release v${{ steps.version.outputs.version }}
